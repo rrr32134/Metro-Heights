@@ -10,23 +10,23 @@
     "url": "https://discord.gg/metroheights"
   },
 
-  "team": [
-    {
-      "name": "selxiuas",
-      "role": "Founder",
-      "avatar": "https://cdn.discordapp.com/icons/1473800047023096032/d28201fc6ce6c5d076b90ac53af17ed0.webp?size=1024"
-    }
-    {
-      "name": "Ksubi",
-      "role": "Founder",
-      "avatar": "https://cdn.discordapp.com/icons/1473800047023096032/d28201fc6ce6c5d076b90ac53af17ed0.webp?size=1024"
-    },
-    {
-      "name": "$4nip5m",
-      "role": "Founder",
-      "avatar": "https://cdn.discordapp.com/icons/1473800047023096032/d28201fc6ce6c5d076b90ac53af17ed0.webp?size=1024"
-    }       
-  ],
+"team": [
+  {
+    "name": "selxiuas",
+    "role": "Founder",
+    "avatar": "https://cdn.discordapp.com/icons/1473800047023096032/d28201fc6ce6c5d076b90ac53af17ed0.webp?size=1024"
+  },
+  {
+    "name": "Ksubi",
+    "role": "Founder",
+    "avatar": "https://cdn.discordapp.com/icons/1473800047023096032/d28201fc6ce6c5d076b90ac53af17ed0.webp?size=1024"
+  },
+  {
+    "name": "$4nip5m",
+    "role": "Founder",
+    "avatar": "https://cdn.discordapp.com/icons/1473800047023096032/d28201fc6ce6c5d076b90ac53af17ed0.webp?size=1024"
+  }
+],
 
   "rules": [
    "No RDM",
